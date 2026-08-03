@@ -1,0 +1,2976 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Steel Pipes & Tubes - India Steel Industries</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI",
+          sans-serif;
+        line-height: 1.7;
+        color: #1a1a1a;
+        background: #fff;
+      }
+
+      /* Top Bar */
+      .top-bar {
+        background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+        color: #fff;
+        padding: 12px 0;
+        font-size: 13px;
+      }
+
+      .top-bar .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .top-bar-left {
+        display: flex;
+        gap: 35px;
+        align-items: center;
+      }
+
+      .top-bar-left span {
+        opacity: 0.9;
+        letter-spacing: 0.3px;
+      }
+
+      .top-bar-right a {
+        color: #fff;
+        text-decoration: none;
+        margin-left: 30px;
+        font-weight: 500;
+        transition: color 0.3s;
+        letter-spacing: 0.5px;
+      }
+
+      .top-bar-right a:hover {
+        color: #f59e0b;
+      }
+
+      /* Header */
+      header {
+        background: #fff;
+        border-bottom: 1px solid #e5e5e5;
+        padding: 25px 0;
+        position: sticky;
+        top: 0;
+        z-index: 100;
+        box-shadow: 0 2px 20px rgba(0, 0, 0, 0.04);
+      }
+
+      .container {
+        max-width: 1400px;
+        margin: 0 auto;
+        padding: 0 40px;
+      }
+
+      .header-content {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .logo-section {
+        display: flex;
+        align-items: center;
+        gap: 18px;
+      }
+
+      .logo-icon {
+        background: linear-gradient(135deg, #003366 0%, #004d99 100%);
+        width: 55px;
+        height: 55px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 12px;
+        font-weight: 800;
+        font-size: 22px;
+        color: #fff;
+        box-shadow: 0 4px 15px rgba(0, 51, 102, 0.3);
+      }
+
+      .logo-text h1 {
+        font-size: 26px;
+        font-weight: 800;
+        color: #0a0a0a;
+        letter-spacing: -0.5px;
+      }
+
+      .logo-text p {
+        font-size: 11px;
+        color: #666;
+        font-weight: 500;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        margin-top: 2px;
+      }
+
+      nav ul {
+        display: flex;
+        list-style: none;
+        gap: 5px;
+      }
+
+      nav ul li a {
+        color: #1a1a1a;
+        text-decoration: none;
+        padding: 12px 24px;
+        font-weight: 600;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        transition: all 0.3s;
+        border-radius: 8px;
+      }
+
+      nav ul li a:hover,
+      nav ul li a.active {
+        background: #003366;
+        color: #fff;
+      }
+
+      /* Breadcrumb */
+      .breadcrumb {
+        background: #fafafa;
+        padding: 18px 0;
+        border-bottom: 1px solid #e5e5e5;
+      }
+
+      .breadcrumb-nav {
+        display: flex;
+        gap: 12px;
+        align-items: center;
+        font-size: 13px;
+      }
+
+      .breadcrumb-nav a {
+        color: #666;
+        text-decoration: none;
+        transition: color 0.3s;
+        font-weight: 500;
+      }
+
+      .breadcrumb-nav a:hover {
+        color: #003366;
+      }
+
+      .breadcrumb-nav span {
+        color: #0a0a0a;
+        font-weight: 600;
+      }
+
+      /* Hero Section */
+      .hero {
+        background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 100%);
+        padding: 80px 0;
+        text-align: center;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: radial-gradient(
+          circle at 50% 0%,
+          rgba(0, 51, 102, 0.3),
+          transparent 70%
+        );
+      }
+
+      .hero-content {
+        position: relative;
+        z-index: 1;
+      }
+
+      .hero h2 {
+        font-size: 48px;
+        font-weight: 800;
+        color: #fff;
+        margin-bottom: 20px;
+        letter-spacing: -1px;
+      }
+
+      .hero p {
+        font-size: 18px;
+        color: #ccc;
+        max-width: 700px;
+        margin: 0 auto;
+        line-height: 1.8;
+      }
+
+      /* Filter Section */
+      .filter-section {
+        background: #fafafa;
+        padding: 30px 0;
+        border-bottom: 1px solid #e5e5e5;
+        position: sticky;
+        top: 86px;
+        z-index: 99;
+      }
+
+      .filter-container {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+
+      .filter-label {
+        font-weight: 700;
+        color: #0a0a0a;
+        font-size: 14px;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+
+      .filter-buttons {
+        display: flex;
+        gap: 12px;
+        flex-wrap: wrap;
+        flex: 1;
+      }
+
+      .filter-btn {
+        background: #fff;
+        border: 2px solid #e5e5e5;
+        padding: 12px 28px;
+        border-radius: 50px;
+        font-weight: 600;
+        font-size: 13px;
+        cursor: pointer;
+        transition: all 0.3s;
+        color: #666;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+      }
+
+      .filter-btn:hover {
+        border-color: #003366;
+        color: #003366;
+        background: #eff6ff;
+      }
+
+      .filter-btn.active {
+        background: #003366;
+        color: #fff;
+        border-color: #003366;
+      }
+
+      .search-box {
+        display: flex;
+        align-items: center;
+        background: #fff;
+        border: 2px solid #e5e5e5;
+        border-radius: 50px;
+        padding: 8px 20px;
+        min-width: 250px;
+        transition: border-color 0.3s;
+      }
+
+      .search-box:focus-within {
+        border-color: #003366;
+      }
+
+      .search-box input {
+        border: none;
+        outline: none;
+        padding: 6px 10px;
+        font-size: 14px;
+        width: 100%;
+      }
+
+      .search-box span {
+        color: #999;
+      }
+
+      .results-count {
+        color: #666;
+        font-size: 15px;
+        margin-bottom: 30px;
+        font-weight: 500;
+      }
+
+      .hidden {
+        display: none !important;
+      }
+
+      /* Category Section */
+      .category-section {
+        padding: 80px 0;
+        background: #fff;
+      }
+
+      .section-header {
+        text-align: center;
+        margin-bottom: 60px;
+      }
+
+      .section-header h2 {
+        font-size: 42px;
+        font-weight: 800;
+        color: #0a0a0a;
+        margin-bottom: 15px;
+        letter-spacing: -0.5px;
+      }
+
+      .section-header p {
+        font-size: 16px;
+        color: #666;
+        font-weight: 500;
+      }
+
+      .category-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 35px;
+      }
+
+      .category-item {
+        background: #fff;
+        border-radius: 20px;
+        overflow: hidden;
+        box-shadow: 0 4px 30px rgba(0, 0, 0, 0.08);
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        cursor: pointer;
+        border: 2px solid transparent;
+      }
+
+      .category-item:hover {
+        transform: translateY(-12px);
+        box-shadow: 0 20px 60px rgba(0, 0, 0, 0.15);
+        border-color: #003366;
+      }
+
+      .category-item.selected {
+        border-color: #003366;
+        box-shadow: 0 20px 60px rgba(0, 51, 102, 0.25);
+      }
+
+      .category-image {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        transition: transform 0.4s;
+      }
+
+      .category-item:hover .category-image {
+        transform: scale(1.05);
+      }
+
+      .category-info {
+        padding: 35px;
+      }
+
+      .category-badge {
+        display: inline-block;
+        background: #003366;
+        color: #fff;
+        padding: 6px 14px;
+        border-radius: 20px;
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 0.5px;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+      }
+
+      .category-info h3 {
+        font-size: 22px;
+        font-weight: 700;
+        color: #0a0a0a;
+        margin-bottom: 12px;
+        letter-spacing: -0.3px;
+      }
+
+      .category-info p {
+        font-size: 15px;
+        color: #666;
+        line-height: 1.7;
+      }
+
+      /* Modal Styles */
+      .modal {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: #fff;
+        z-index: 1000;
+        overflow-y: auto;
+        animation: fadeInModal 0.4s ease;
+      }
+
+      .modal.active {
+        display: block;
+      }
+
+      @keyframes fadeInModal {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes slideUp {
+        from {
+          opacity: 0;
+          transform: translateY(50px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+        }
+        to {
+          opacity: 1;
+        }
+      }
+
+      @keyframes float {
+        0%,
+        100% {
+          transform: translateY(0px);
+        }
+        50% {
+          transform: translateY(-10px);
+        }
+      }
+
+      @keyframes shimmer {
+        0% {
+          background-position: -1000px 0;
+        }
+        100% {
+          background-position: 1000px 0;
+        }
+      }
+
+      @keyframes pulse {
+        0%,
+        100% {
+          opacity: 1;
+        }
+        50% {
+          opacity: 0.7;
+        }
+      }
+
+      .modal-header {
+        background: linear-gradient(135deg, #0c0c0c 0%, #012e5b 100%);
+        padding: 40px 0;
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        box-shadow: 0 8px 40px rgba(0, 51, 102, 0.4);
+      }
+
+      .modal-header .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        animation: slideUp 0.6s ease;
+      }
+
+      .modal-header h2 {
+        font-size: 38px;
+        font-weight: 800;
+        color: #fff;
+        letter-spacing: -0.5px;
+      }
+
+      .close-button {
+        background: #022875;
+        color: #f8f5f5;
+        border: none;
+        padding: 14px 32px;
+        border-radius: 50px;
+        font-weight: 700;
+        font-size: 15px;
+        cursor: pointer;
+        transition: all 0.3s;
+        letter-spacing: 0.5px;
+      }
+
+      .close-button:hover {
+        background: #003366;
+        color: #fff;
+        transform: scale(1.05);
+      }
+
+      .modal-content {
+        padding: 60px 0 80px;
+        background: #ffffff;
+        position: relative;
+      }
+
+      .modal-content::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        right: 0;
+        height: 300px;
+        background: radial-gradient(
+          ellipse at top,
+          rgba(0, 0, 0, 0.03),
+          transparent
+        );
+        pointer-events: none;
+      }
+
+      /* Content Sections with Scroll Animations */
+      .spec-section {
+        margin-bottom: 60px;
+        opacity: 0;
+        transform: translateY(30px);
+        transition: all 0.6s ease-out;
+      }
+
+      .spec-section.visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      /* Specifications Content */
+      .spec-content {
+        background: #ffffff;
+        border-radius: 20px;
+        padding: 50px;
+        box-shadow: 0 10px 40px rgba(0, 51, 102, 0.08);
+        border-left: 5px solid #003366;
+        position: relative;
+        overflow: hidden;
+        transition: all 0.4s ease;
+      }
+
+      .spec-content::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(0, 51, 102, 0.05),
+          transparent
+        );
+        transition: left 0.6s ease;
+      }
+
+      .spec-content:hover::before {
+        left: 100%;
+      }
+
+      .spec-content:hover {
+        box-shadow: 0 15px 50px rgba(0, 51, 102, 0.15);
+        transform: translateX(5px);
+      }
+
+      .spec-content h3 {
+        font-size: 32px;
+        font-weight: 800;
+        color: #003366;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 3px solid #f59e0b;
+        position: relative;
+        display: inline-block;
+      }
+
+      .spec-content h3::after {
+        content: "";
+        position: absolute;
+        bottom: -3px;
+        left: 0;
+        width: 0;
+        height: 3px;
+        background: #003366;
+        transition: width 0.6s ease;
+      }
+
+      .spec-content:hover h3::after {
+        width: 100%;
+      }
+
+      .spec-content h4 {
+        font-size: 20px;
+        font-weight: 700;
+        color: #003366;
+        margin: 25px 0 15px;
+        padding-left: 20px;
+        border-left: 4px solid #f59e0b;
+        position: relative;
+      }
+
+      .spec-content h4::before {
+        content: "⚙️";
+        position: absolute;
+        left: -30px;
+        animation: float 3s ease-in-out infinite;
+      }
+
+      .spec-content p {
+        font-size: 17px;
+        line-height: 1.9;
+        color: #495057;
+        margin-bottom: 20px;
+        text-align: justify;
+        position: relative;
+        padding-left: 25px;
+      }
+
+      .spec-content p::before {
+        content: "";
+        position: absolute;
+        left: 0;
+        top: 10px;
+        width: 8px;
+        height: 8px;
+        background: #f59e0b;
+        border-radius: 50%;
+        animation: pulse 2s ease-in-out infinite;
+      }
+
+      .spec-content p strong {
+        color: #003366;
+        font-weight: 700;
+        font-size: 18px;
+      }
+
+      /* Feature Highlights */
+      .features-section {
+        background: linear-gradient(135deg, #edeeef 0%, #f9fafb 100%);
+        border-radius: 25px;
+        padding: 50px;
+        margin: 50px 0;
+        color: #060606;
+        box-shadow: 0 20px 60px rgba(7, 7, 7, 0.3);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .features-section::before {
+        content: "";
+        position: absolute;
+        top: -50%;
+        right: -50%;
+        width: 200%;
+        height: 200%;
+        background: radial-gradient(circle, rgba(14, 13, 13, 0.1), transparent);
+        animation: float 8s ease-in-out infinite;
+      }
+
+      .features-section h3 {
+        font-size: 32px;
+        font-weight: 800;
+        margin-bottom: 30px;
+        color: #080808;
+        text-align: center;
+        position: relative;
+        z-index: 1;
+      }
+
+      .feature-row {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 30px;
+        position: relative;
+        z-index: 1;
+      }
+
+      .feature-box {
+        background: rgb(243, 242, 242);
+        backdrop-filter: blur(10px);
+        border-radius: 15px;
+        padding: 30px;
+        border: 2px solid rgba(10, 10, 10, 0.2);
+        transition: all 0.4s ease;
+      }
+
+      .feature-box:hover {
+        background: rgba(245, 158, 11, 0.2);
+        border-color: #f59e0b;
+        transform: translateY(-5px);
+      }
+
+      .feature-box h4 {
+        font-size: 20px;
+        font-weight: 700;
+        margin-bottom: 15px;
+        color: #080808;
+      }
+
+      .feature-box h4::before {
+        content: attr(data-icon);
+        margin-right: 10px;
+      }
+
+      .feature-box p {
+        font-size: 16px;
+        line-height: 1.7;
+        color: rgba(4, 4, 4, 0.9);
+      }
+
+      /* Applications Tags */
+      .applications-section {
+        margin: 50px 0;
+      }
+
+      .applications-section h3 {
+        font-size: 32px;
+        font-weight: 800;
+        color: #003366;
+        margin-bottom: 30px;
+        text-align: center;
+      }
+
+      /* Divider Line */
+      .divider {
+        height: 3px;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          #003366,
+          #f59e0b,
+          #003366,
+          transparent
+        );
+        margin: 50px 0;
+        border-radius: 5px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .divider::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.8),
+          transparent
+        );
+        animation: shimmer 3s infinite;
+      }
+
+      /* Scroll Progress Bar */
+      .scroll-progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 0%;
+        height: 4px;
+        background: linear-gradient(90deg, #003366, #f59e0b);
+        z-index: 1001;
+        transition: width 0.1s ease;
+      }
+
+      /* Applications Image Grid */
+      .app-images-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 25px;
+        margin-top: 40px;
+      }
+
+      .app-image-card {
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        height: 280px;
+        cursor: pointer;
+        border: 2px solid #e0e0e0;
+        transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        animation: fadeIn 0.6s ease-out backwards;
+      }
+
+      .app-image-card:nth-child(1) {
+        animation-delay: 0.1s;
+      }
+      .app-image-card:nth-child(2) {
+        animation-delay: 0.15s;
+      }
+      .app-image-card:nth-child(3) {
+        animation-delay: 0.2s;
+      }
+      .app-image-card:nth-child(4) {
+        animation-delay: 0.25s;
+      }
+      .app-image-card:nth-child(5) {
+        animation-delay: 0.3s;
+      }
+      .app-image-card:nth-child(6) {
+        animation-delay: 0.35s;
+      }
+      .app-image-card:nth-child(7) {
+        animation-delay: 0.4s;
+      }
+      .app-image-card:nth-child(8) {
+        animation-delay: 0.45s;
+      }
+
+      .app-image-card:hover {
+        transform: translateY(-10px);
+        box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+        border-color: #003366;
+      }
+
+      .app-image-card img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+      }
+
+      .app-image-card:hover img {
+        transform: scale(1.1);
+      }
+
+      .app-image-overlay {
+        position: absolute;
+        bottom: 0;
+        left: 0;
+        right: 0;
+        background: linear-gradient(
+          to top,
+          rgba(0, 0, 0, 0.95) 0%,
+          rgba(0, 0, 0, 0.7) 60%,
+          transparent 100%
+        );
+        padding: 25px;
+        transform: translateY(0);
+        transition: all 0.4s ease;
+      }
+
+      .app-image-card:hover .app-image-overlay {
+        background: linear-gradient(
+          to top,
+          rgba(0, 51, 102, 0.95) 0%,
+          rgba(0, 51, 102, 0.8) 60%,
+          transparent 100%
+        );
+      }
+
+      .app-image-overlay h4 {
+        color: #ffffff;
+        font-size: 16px;
+        font-weight: 700;
+        margin: 0;
+        letter-spacing: 0.5px;
+      }
+
+      /* Configuration Row Layout */
+      .config-row {
+        display: grid;
+        grid-template-columns: 1fr 380px;
+        gap: 40px;
+        align-items: center;
+        margin: 40px 0;
+        padding: 30px 0;
+        border-bottom: 1px solid #e0e0e0;
+      }
+
+      .config-row:last-of-type {
+        border-bottom: none;
+      }
+
+      .config-row.reverse {
+        grid-template-columns: 380px 1fr;
+      }
+
+      .config-text {
+        order: 1;
+      }
+
+      .config-row.reverse .config-text {
+        order: 2;
+      }
+
+      .config-image {
+        order: 2;
+        position: relative;
+        border-radius: 15px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+        border: 2px solid #e0e0e0;
+        transition: all 0.4s ease;
+        height: 320px;
+      }
+
+      .config-row.reverse .config-image {
+        order: 1;
+      }
+
+      .config-image:hover {
+        border-color: #003366;
+        box-shadow: 0 15px 40px rgba(0, 51, 102, 0.25);
+        transform: translateY(-5px);
+      }
+
+      .config-image img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: transform 0.6s ease;
+      }
+
+      .config-image:hover img {
+        transform: scale(1.08);
+      }
+
+      /* Footer */
+      footer {
+        background: #0a0a0a;
+        color: #ccc;
+        padding: 60px 0 30px;
+      }
+
+      .footer-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 40px;
+        margin-bottom: 40px;
+      }
+
+      .footer-col h3 {
+        color: #f59e0b;
+        font-size: 18px;
+        font-weight: 700;
+        margin-bottom: 20px;
+        letter-spacing: 0.5px;
+      }
+
+      .footer-col p {
+        font-size: 14px;
+        line-height: 1.8;
+        color: #999;
+      }
+
+      .footer-col ul {
+        list-style: none;
+      }
+
+      .footer-col ul li {
+        margin-bottom: 10px;
+      }
+
+      .footer-col ul li a {
+        color: #999;
+        text-decoration: none;
+        font-size: 14px;
+        transition: color 0.3s;
+      }
+
+      .footer-col ul li a:hover {
+        color: #f59e0b;
+      }
+
+      .footer-bottom {
+        text-align: center;
+        padding-top: 30px;
+        border-top: 1px solid #222;
+        color: #666;
+        font-size: 13px;
+      }
+
+      /* Responsive Design */
+      @media (max-width: 1024px) {
+        .config-row,
+        .config-row.reverse {
+          grid-template-columns: 1fr;
+          gap: 25px;
+        }
+
+        .config-text,
+        .config-row.reverse .config-text {
+          order: 1;
+        }
+
+        .config-image,
+        .config-row.reverse .config-image {
+          order: 2;
+        }
+
+        .config-image {
+          height: 280px;
+        }
+
+        .app-images-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .category-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+
+        .footer-grid {
+          grid-template-columns: repeat(2, 1fr);
+        }
+      }
+
+      @media (max-width: 768px) {
+        .app-images-grid,
+        .category-grid,
+        .footer-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .config-image {
+          height: 240px;
+        }
+
+        .hero h2 {
+          font-size: 36px;
+        }
+
+        nav ul {
+          flex-wrap: wrap;
+          justify-content: center;
+        }
+
+        .filter-container {
+          flex-direction: column;
+          align-items: flex-start;
+        }
+
+        .search-box {
+          width: 100%;
+        }
+
+        .feature-row {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+      <link rel="stylesheet" href="enhancements.css" />
+  </head>
+  <body>
+    <!-- Top Bar -->
+    <div class="top-bar">
+      <div class="container">
+        <div class="top-bar-left">
+          <span>📧 info@indiasteelind.com</span>
+          <span>📞 +91 22 4567 8900</span>
+        </div>
+        <div class="top-bar-right">
+          <a href="#quote">Get Quote</a>
+          <a href="#contact">Contact Us</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Header -->
+    <header>
+      <div class="container">
+        <div class="header-content">
+          <div class="logo-section">
+            <div class="logo-icon">ISI</div>
+            <div class="logo-text">
+              <h1>INDIA STEEL INDUSTRIES</h1>
+              <p>Quality Steel Solutions Since 1998</p>
+            </div>
+          </div>
+          <nav>
+            <ul>
+              <li><a href="index.html">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="index.html#products" class="active">Products</a></li>
+              <li><a href="#features">Why Choose Us</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <section class="breadcrumb">
+      <div class="container">
+        <div class="breadcrumb-nav">
+          <a href="index.html">Home</a>
+          <span>›</span>
+          <a href="index.html#products">Products</a>
+          <span>›</span>
+          <span>Steel Pipes & Tubes</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Hero -->
+        <section class="hero-carousel">
+          <div class="hc-slide active"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rusty%20steel%20pipes%20piled%20up%20on%20the%20roadside.jpg" alt="🛠️ Steel Pipes & Tubes" loading="eager"/></div>
+          <div class="hc-slide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Repair%20and%20welding%20of%20steam%20pipes.jpg" alt="🛠️ Steel Pipes & Tubes" loading="lazy"/></div>
+          <div class="hc-slide"><img src="https://commons.wikimedia.org/wiki/Special:FilePath/Stainless%20steel%20coiled%20tubes%20made%20by%20Sandvik.jpg" alt="🛠️ Steel Pipes & Tubes" loading="lazy"/></div>
+      <div class="hc-content">
+        <span class="hc-eyebrow">Steel Pipes & Tubes</span>
+        <h2>🛠️ Steel Pipes & Tubes</h2>
+        <p class="hc-sub">MS, ERW, Seamless, and Hollow Section Pipes & Tubes for structural, plumbing, and industrial applications.</p>
+        <div class="hc-cta">
+          <a href="index.html#contact" class="hc-btn primary">Get a Quote →</a>
+          <a href="#productGrid" class="hc-btn ghost">Browse Catalog</a>
+        </div>
+      </div>
+      <button class="hc-nav hc-prev" aria-label="Previous slide">‹</button>
+      <button class="hc-nav hc-next" aria-label="Next slide">›</button>
+      <div class="hc-dots"></div>
+    </section>
+
+    <section class="trust-bar reveal">
+      <div class="container">
+        <div class="trust-grid">
+          <div class="trust-item">
+            <div class="trust-num" data-count="18"><span class="trust-suffix">+</span></div>
+            <div class="trust-label">Years in Business</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-num" data-count="9500"><span class="trust-suffix">+</span></div>
+            <div class="trust-label">Tons Supplied Yearly</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-num" data-count="720"><span class="trust-suffix">+</span></div>
+            <div class="trust-label">Happy Clients</div>
+          </div>
+          <div class="trust-item">
+            <div class="trust-num" data-count="60"><span class="trust-suffix">+</span></div>
+            <div class="trust-label">Product Lines</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="why-us">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>Why Buy From India Steel Industries</h2>
+          <p>Built on mill-direct sourcing, tested material and delivery you can plan around</p>
+        </div>
+        <div class="why-us-grid">
+          <div class="why-card reveal">
+            <div class="why-icon">✅</div>
+            <h4>Mill-Tested Quality</h4>
+            <p>Every batch is backed by mill test certificates and IS-standard compliance documentation.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon">🚚</div>
+            <h4>Pan-India Delivery</h4>
+            <p>Dispatch from our stockyard within 24-48 hours, with dedicated logistics for bulk orders.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon">🛠️</div>
+            <h4>Custom Fabrication</h4>
+            <p>In-house cutting, drilling and welding to your drawing before the material even leaves us.</p>
+          </div>
+          <div class="why-card reveal">
+            <div class="why-icon">💰</div>
+            <h4>Mill-Direct Pricing</h4>
+            <p>No middlemen markups — we buy direct from primary producers and pass on the savings.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- Filter Section -->
+    <section class="filter-section">
+      <div class="container">
+        <div class="filter-container">
+          <span class="filter-label">Filter By:</span>
+          <div class="filter-buttons">
+            <button class="filter-btn active" onclick="filterProducts('all')">
+              All Products
+            </button>
+            <button class="filter-btn" onclick="filterProducts('pipes')">
+              Pipes
+            </button>
+            <button class="filter-btn" onclick="filterProducts('hollow')">
+              Hollow Sections
+            </button>
+            <button class="filter-btn" onclick="filterProducts('stainless')">
+              Stainless Steel
+            </button>
+          </div>
+          <div class="search-box">
+            <span>🔍</span>
+            <input
+              type="text"
+              placeholder="Search products..."
+              oninput="searchProducts(this.value)"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Section -->
+    <section class="category-section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Select a Product Category</h2>
+          <p>Click on any product to view detailed specifications</p>
+        </div>
+        <p class="results-count" id="resultsCount">Showing 11 products</p>
+        <div class="category-grid" id="productGrid">
+          <div class="category-item" data-category="pipes" data-name="API 5L Line Pipes" onclick="openModal('api-line-pipes', this)">
+            <span class="new-badge">New Arrival</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Repair%20and%20welding%20of%20steam%20pipes.jpg" alt="API 5L Line Pipes" class="category-image" />
+            <div class="category-info">
+              <span class="category-badge">Oil & Gas</span>
+              <h3>API 5L Line Pipes</h3>
+              <p>Seamless and ERW line pipes built for cross-country oil and gas pipelines.</p>
+            </div>
+          </div>
+          <div class="category-item" data-category="pipes" data-name="Galvanized (GI) Pipes" onclick="openModal('gi-pipes', this)">
+            <span class="new-badge">New Arrival</span>
+            <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Stainless%20steel%20coiled%20tubes%20made%20by%20Sandvik.jpg" alt="Galvanized (GI) Pipes" class="category-image" />
+            <div class="category-info">
+              <span class="category-badge">Corrosion Resistant</span>
+              <h3>Galvanized (GI) Pipes</h3>
+              <p>Hot-dip galvanized pipes for plumbing, fencing and outdoor structural use.</p>
+            </div>
+          </div>
+
+          <!-- MS Black Pipes -->
+          <div
+            class="category-item"
+            data-category="pipes"
+            data-name="MS Black Pipes IS:1239"
+            onclick="openModal('ms-black-pipes', this)"
+          >
+            <img
+              src="https://www.steeltubesindia.net/img/is-1239-pipe.jpg"
+              alt="MS Black Pipes"
+              class="category-image"
+            />
+            <div class="category-info">
+              <span class="category-badge">Pipes</span>
+              <h3>MS Black Pipes</h3>
+              <p>IS:1239 A/B/C Class for structural & plumbing applications</p>
+            </div>
+          </div>
+
+          <!-- GI Pipes -->
+          <div
+            class="category-item"
+            data-category="pipes"
+            data-name="GI Pipes Galvanized"
+            onclick="openModal('gi-pipes', this)"
+          >
+            <img
+              src="https://aliyaqoob.com/resource/image/1665650329Galvanized-Iron-Pipes-315x315-1.jpg"
+              alt="GI Pipes"
+              class="category-image"
+            />
+            <div class="category-info">
+              <span class="category-badge">Pipes</span>
+              <h3>GI Pipes</h3>
+              <p>Galvanized pipes with superior corrosion resistance</p>
+            </div>
+          </div>
+
+          <!-- Seamless Pipes -->
+          <div
+            class="category-item"
+            data-category="pipes"
+            data-name="Seamless Pipes ASTM API"
+            onclick="openModal('seamless-pipes', this)"
+          >
+            <img
+              src="https://www.astmsteelpipes.com/uploaded_files/category_images/Seamless-Steel-Pipe01_10_37.jpg"
+              alt="Seamless Pipes"
+              class="category-image"
+            />
+            <div class="category-info">
+              <span class="category-badge">Pipes</span>
+              <h3>Seamless Pipes</h3>
+              <p>ASTM/API grade pipes for high-pressure applications</p>
+            </div>
+          </div>
+
+          <!-- ERW Pipes -->
+          <div
+            class="category-item"
+            data-category="pipes"
+            data-name="ERW Pipes Electric Resistance Welded"
+            onclick="openModal('erw-pipes', this)"
+          >
+            <img
+              src="https://www.oshwin.com/images/stainless-steel-erw-pipe-2.jpg"
+              alt="ERW Pipes"
+              class="category-image"
+            />
+            <div class="category-info">
+              <span class="category-badge">Pipes</span>
+              <h3>ERW Pipes</h3>
+              <p>Electric Resistance Welded pipes for general use</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Modals -->
+    <!-- MS Black Pipes Modal -->
+    <div class="modal" id="modal-ms-black-pipes">
+      <div class="scroll-progress" id="scrollProgressMSBlack"></div>
+      <div class="modal-header">
+        <div class="container">
+          <h2>⚫ MS Black Pipes (IS:1239 — A/B/C Class)</h2>
+          <button class="close-button" onclick="closeModal()">✕ Close</button>
+        </div>
+      </div>
+      <div class="modal-content">
+        <div class="container">
+          <div class="divider"></div>
+
+          <!-- Product Overview Section -->
+          <div class="spec-content spec-section">
+            <h3>Product Types & Class Specifications</h3>
+
+            <!-- Class A - Light Grade -->
+            <div class="config-row">
+              <div class="config-text">
+                <h4>Class A - Light Grade Pipes</h4>
+                <p>
+                  <strong>Design:</strong> Thin-walled construction per IS:1239
+                  Part 1 Class A specifications, offering economical solution
+                  for low-pressure water supply and general plumbing
+                  applications. Wall thickness ranges from 2.0mm to 3.65mm
+                  depending on nominal bore. Lighter weight facilitates easier
+                  handling and installation in residential and light commercial
+                  projects.
+                </p>
+                <p>
+                  <strong>Pressure Rating:</strong> Designed for working
+                  pressures up to 6 bar (87 psi) at ambient temperature.
+                  Suitable for cold water distribution, drainage systems, and
+                  non-critical structural applications. End preparation
+                  available in plain ends for welding or screwed & socketed
+                  (S&S) with BSP threads for threaded connections.
+                </p>
+              </div>
+              <div class="config-image">
+                <img
+                  src="https://www.steeltubesindia.net/img/is-1239-pipe.jpg"
+                  alt="MS Black Pipes Class A"
+                />
+              </div>
+            </div>
+
+            <!-- Class B - Medium Grade -->
+            <div class="config-row reverse">
+              <div class="config-image">
+                <img
+                  src="https://cpimg.tistatic.com/11055152/b/4/Medium-Grade-B-Class-Gi-Pipe..jpg"
+                  alt="MS Black Pipes Class B"
+                />
+              </div>
+              <div class="config-text">
+                <h4>Class B - Medium Grade Pipes</h4>
+                <p>
+                  <strong>Construction:</strong> Standard wall thickness per
+                  IS:1239 Class B offering balanced strength and economy for
+                  general industrial piping. Wall thickness 2.35mm to 4.85mm
+                  provides adequate pressure containment for most water supply,
+                  steam, and compressed air systems. Most widely specified grade
+                  for commercial building services and light industrial
+                  applications.
+                </p>
+                <p>
+                  <strong>Applications:</strong> Working pressure ratings up to
+                  10 bar (145 psi) make Class B suitable for low-pressure steam
+                  systems, potable water distribution, fire protection sprinkler
+                  feeds, and HVAC hydronic piping. Welding quality allows
+                  fabrication of piping assemblies, manifolds, and custom
+                  spools. Available in 6m standard lengths with custom cutting
+                  services.
+                </p>
+              </div>
+            </div>
+
+            <!-- Class C - Heavy Grade -->
+            <div class="config-row">
+              <div class="config-text">
+                <h4>Class C - Heavy Grade Pipes</h4>
+                <p>
+                  <strong>Heavy Wall Design:</strong> Maximum wall thickness per
+                  IS:1239 Class C specifications ranging from 2.65mm to 5.40mm,
+                  providing highest strength and pressure capacity in the black
+                  pipe range. Suitable for high-pressure industrial services,
+                  structural applications, and systems subject to external loads
+                  or mechanical stress.
+                </p>
+                <p>
+                  <strong>Pressure Capability:</strong> Designed for working
+                  pressures up to 16 bar (232 psi) in water service and 10 bar
+                  saturated steam. Heavy wall construction provides superior
+                  impact resistance, bending strength, and fatigue life under
+                  cyclic loading. Preferred for underground installation, buried
+                  service lines, and applications requiring long-term durability
+                  without protective coatings.
+                </p>
+              </div>
+              <div class="config-image">
+                <img
+                  src="https://4.imimg.com/data4/XL/CB/MY-14677630/heavy-c-class-ms-pipes-250x250.jpg"
+                  alt="MS Black Pipes Class C"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Manufacturing & Standards -->
+          <div class="spec-content spec-section">
+            <h3>Manufacturing Process & Quality Standards</h3>
+
+            <h4>Production Methods</h4>
+            <p>
+              <strong>Hot-Finished Process:</strong> Seamless tubes manufactured
+              through piercing and pilgering of solid steel billets at
+              temperatures above 900°C. Hot working produces fine grain
+              microstructure with excellent ductility and toughness. No
+              longitudinal weld seam eliminates potential failure point in
+              pressure applications. Normalized or stress-relieved heat
+              treatment ensures uniform mechanical properties.
+            </p>
+            <p>
+              <strong>ERW Welded Construction:</strong> Larger diameter pipes
+              (above 150mm NB) typically manufactured by electric resistance
+              welding of hot-rolled steel strip. High-frequency induction
+              welding produces narrow heat-affected zone (HAZ) with weld
+              strength matching base material. Post-weld heat treatment removes
+              residual stresses. Online ultrasonic and eddy current testing
+              verifies weld integrity.
+            </p>
+
+            <h4>Material Composition & Properties</h4>
+            <p>
+              <strong>Steel Grade:</strong> Low carbon mild steel per IS:1239
+              Part 1 with typical composition: Carbon 0.15-0.25%, Manganese
+              0.30-0.90%, Silicon 0.10-0.35%, Sulfur ≤0.050%, Phosphorus
+              ≤0.050%. Low carbon content ensures excellent weldability using
+              SMAW, GMAW, or GTAW processes without preheat or post-weld heat
+              treatment requirements for most applications.
+            </p>
+            <p>
+              <strong>Mechanical Properties:</strong> Minimum tensile strength
+              330 MPa (48,000 psi), yield strength 195 MPa (28,000 psi) provide
+              adequate strength for structural and pressure applications.
+              Minimum 23% elongation in 50mm gauge length demonstrates good
+              ductility for bending, threading, and forming operations. Charpy
+              V-notch impact energy 27J at room temperature ensures fracture
+              toughness.
+            </p>
+
+            <h4>Dimensional Standards & Tolerances</h4>
+            <p>
+              <strong>Size Range:</strong> Available in nominal bore sizes 15mm
+              (1/2") to 300mm (12") covering complete range of building services
+              and light industrial requirements. Outside diameter (OD) per
+              IS:1239 Part 1 Table 1 corresponds to standard British pipe thread
+              sizes for interchangeability. Lengths typically 6000mm (20 feet)
+              with tolerance +50mm/-0mm.
+            </p>
+            <p>
+              <strong>Wall Thickness Tolerance:</strong> Permissible variation
+              ±10% on specified wall thickness per IS:1239 requirements. OD
+              tolerance ±1% ensures proper fit with standard pipe fittings,
+              flanges, and support systems. Straightness tolerance 2mm per meter
+              of length. Ovality (difference between maximum and minimum
+              diameter) not exceeding 2% of specified OD.
+            </p>
+
+            <h4>Surface Treatment & Protection</h4>
+            <p>
+              <strong>Black Finish:</strong> As-manufactured oxide scale surface
+              finish without galvanizing or painting. Light oil coating or
+              rust-preventive compound applied for storage and shipping
+              protection. Black pipes intended for indoor service or
+              applications where external coating will be field-applied. Lower
+              cost than galvanized alternative for temporary or indoor
+              installations.
+            </p>
+            <p>
+              <strong>End Preparation:</strong> Plain end (PE) pipes supplied
+              with square-cut ends for welding or flanging. Screwed & Socketed
+              (S&S) pipes supplied with BSP (British Standard Pipe) threads on
+              one end and socket on other end for make-up joints. Thread quality
+              per IS:554 with GO/NO-GO thread gauging verification. Threads
+              protected with plastic caps during transit.
+            </p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Features Section -->
+          <div class="features-section spec-section">
+            <h3>Key Features & Performance Benefits</h3>
+            <div class="feature-row">
+              <div class="feature-box">
+                <h4 data-icon="💰">Cost-Effective Solution</h4>
+                <p>
+                  MS black pipes offer lowest initial cost among steel piping
+                  options, making them ideal for budget-conscious projects and
+                  temporary installations. Elimination of galvanizing process
+                  reduces manufacturing cost by 20-30% compared to GI pipes.
+                  Wide availability and standardized dimensions ensure
+                  competitive pricing and short lead times. Suitable for
+                  applications where external corrosion protection is not
+                  required or will be field-applied.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="🔧">Excellent Weldability</h4>
+                <p>
+                  Low carbon content (0.15-0.25% C) and minimal alloying
+                  elements provide superior weldability without preheat
+                  requirements. Compatible with all common welding processes
+                  including SMAW (stick), GMAW (MIG), GTAW (TIG), and gas
+                  welding. No special electrodes or filler materials required.
+                  Weld joints achieve 100% strength of base material. Ideal for
+                  custom fabrication of piping assemblies, manifolds, and
+                  structural frameworks.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="💪">High Tensile Strength</h4>
+                <p>
+                  Minimum 330 MPa tensile strength exceeds requirements for most
+                  water, air, and low-pressure steam applications. Class C
+                  heavy-wall pipes provide structural load-bearing capability
+                  for use as columns, handrails, and scaffolding components.
+                  Good fatigue resistance under cyclic pressure loading. Impact
+                  toughness suitable for outdoor installation in temperate
+                  climates. Maintains properties from -10°C to +120°C service
+                  temperature range.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="🔄">Versatile Applications</h4>
+                <p>
+                  Suitable for water supply, drainage, compressed air,
+                  low-pressure steam, structural tubing, and general fabrication
+                  work. Threading capability allows screwed connections for easy
+                  assembly and disassembly. Can be painted, galvanized, or
+                  coated for corrosion protection as needed. Compatible with
+                  standard BS/ISO pipe fittings including elbows, tees,
+                  reducers, flanges, and unions. Available in both plain end for
+                  welding and threaded end for mechanical joints.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Applications -->
+          <div class="applications-section spec-section">
+            <h3>Industry Applications</h3>
+            <div class="app-images-grid">
+              <div class="app-image-card">
+                <img
+                  src="https://havitsteelstructure.com/wp-content/uploads/2020/08/steel-structure-detail-4.jpg"
+                  alt="Construction Framework"
+                />
+                <div class="app-image-overlay">
+                  <h4>🏗️ Building & Construction Frameworks</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Pipes_various.jpg/1200px-Pipes_various.jpg"
+                  alt="Water Supply"
+                />
+                <div class="app-image-overlay">
+                  <h4>🚰 Water Supply & Distribution</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://gates.scene7.com/is/image/gates/india-heavy-machinery?$Image_Responsive_Preset$&scl=1"
+                  alt="Industrial Fabrication"
+                />
+                <div class="app-image-overlay">
+                  <h4>🏭 Industrial Fabrication Works</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://www.universalimplements.com/img/products/category/harrows.png"
+                  alt="Agricultural Equipment"
+                />
+                <div class="app-image-overlay">
+                  <h4>🚜 Agricultural Equipment & Structures</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://5.imimg.com/data5/SELLER/Default/2021/3/UW/QF/CZ/3873256/hvac-building-services-500x500.jpg"
+                  alt="HVAC Systems"
+                />
+                <div class="app-image-overlay">
+                  <h4>❄️ HVAC & Mechanical Systems</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://w-bindustries.com/wp-content/uploads/2017/02/aluminum-industrial-work-platform-wb-industries.jpg"
+                  alt="Scaffolding"
+                />
+                <div class="app-image-overlay">
+                  <h4>🪜 Scaffolding & Temporary Structures</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- GI Pipes Modal -->
+    <div class="modal" id="modal-gi-pipes">
+      <div class="scroll-progress" id="scrollProgressGI"></div>
+      <div class="modal-header">
+        <div class="container">
+          <h2>🛡️ GI Pipes (Galvanized Iron)</h2>
+          <button class="close-button" onclick="closeModal()">✕ Close</button>
+        </div>
+      </div>
+      <div class="modal-content">
+        <div class="container">
+          <div class="divider"></div>
+
+          <!-- Product Types Section -->
+          <div class="spec-content spec-section">
+            <h3>Galvanizing Process & Pipe Types</h3>
+
+            <!-- Hot-Dip Galvanized -->
+            <div class="config-row">
+              <div class="config-text">
+                <h4>Hot-Dip Galvanized (HDG) Pipes</h4>
+                <p>
+                  <strong>Galvanizing Process:</strong> After-fabrication
+                  hot-dip galvanizing per IS:1239 Part 2 and IS:3589 involves
+                  immersing completed pipes in molten zinc bath at 450°C. Zinc
+                  metallurgically bonds to steel substrate forming series of
+                  zinc-iron alloy layers topped with pure zinc outer layer.
+                  Minimum zinc coating weight 610 g/m² (85 microns average
+                  thickness) provides long-term corrosion protection.
+                </p>
+                <p>
+                  <strong>Coating Benefits:</strong> Zinc coating provides both
+                  barrier protection (physical separation from corrosive
+                  environment) and sacrificial (cathodic) protection where zinc
+                  preferentially corrodes to protect underlying steel. Expected
+                  service life 25-30 years in typical atmospheric exposure,
+                  15-20 years in industrial/coastal environments. Self-healing
+                  property: even if coating is damaged, exposed steel edges
+                  protected by adjacent zinc through galvanic action.
+                </p>
+              </div>
+              <div class="config-image">
+                <img
+                  src="https://aliyaqoob.com/resource/image/1665650329Galvanized-Iron-Pipes-315x315-1.jpg"
+                  alt="Hot-Dip Galvanized Pipes"
+                />
+              </div>
+            </div>
+
+            <!-- Thread Types -->
+            <div class="config-row reverse">
+              <div class="config-image">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQPS8g0hm5jqRk1VtAvqpPGvSrKxkMlsSTtlg&s"
+                  alt="Threaded GI Pipes"
+                />
+              </div>
+              <div class="config-text">
+                <h4>Thread Configurations & End Finishes</h4>
+                <p>
+                  <strong>BSP Threading:</strong> British Standard Pipe (BSP)
+                  parallel threads per IS:554 on screwed pipes ensure
+                  compatibility with standard GI fittings throughout Indian
+                  market. Thread dimensions: 15mm (1/2") through 150mm (6") with
+                  11-28 threads per inch depending on size. Threading performed
+                  before galvanizing; threads subsequently over-tapped to
+                  compensate for zinc coating thickness ensuring proper thread
+                  engagement.
+                </p>
+                <p>
+                  <strong>Plain End Option:</strong> Plain end (PE) GI pipes
+                  supplied with square-cut ends for welding or flanging
+                  applications. Welding galvanized pipe requires adequate
+                  ventilation due to zinc fume generation. Post-weld zinc-rich
+                  paint touch-up restores corrosion protection at weld zones.
+                  Flanged connections per IS:1538 allow easy disassembly for
+                  maintenance while maintaining pressure-tight seal.
+                </p>
+              </div>
+            </div>
+
+            <!-- Size Range -->
+            <div class="config-row">
+              <div class="config-text">
+                <h4>Size Range & Wall Thickness Options</h4>
+                <p>
+                  <strong>Complete Size Range:</strong> Available from 15mm NB
+                  (1/2") to 300mm NB (12") covering residential, commercial, and
+                  industrial requirements. Small bore pipes 15-50mm NB commonly
+                  used for plumbing and sprinkler systems. Medium bore 65-150mm
+                  NB for main water distribution and fire protection. Large bore
+                  200-300mm NB for municipal water mains and industrial process
+                  piping.
+                </p>
+                <p>
+                  <strong>Wall Thickness Selection:</strong> Light (Class A),
+                  Medium (Class B), and Heavy (Class C) wall thickness per
+                  IS:1239 accommodate varying pressure and structural load
+                  requirements. Typical wall thickness ranges 2.0mm to 5.40mm.
+                  Heavier walls provide higher pressure ratings, greater
+                  structural strength, and longer service life in aggressive
+                  environments. Specify class based on working pressure,
+                  external loads, and installation conditions.
+                </p>
+              </div>
+              <div class="config-image">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQspNxh7a0tWy0zLfChai4hM7FxaDNuYIfGzg&s"
+                  alt="GI Pipes Size Range"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Technical Specifications -->
+          <div class="spec-content spec-section">
+            <h3>Technical Standards & Material Properties</h3>
+
+            <h4>Applicable Standards</h4>
+            <p>
+              <strong>IS:1239 Part 2:</strong> Primary Indian standard for
+              galvanized mild steel tubes and fittings specifying dimensional
+              requirements, mechanical properties, and zinc coating thickness.
+              Supersedes older IS:1239 (1990) incorporating latest manufacturing
+              and testing methods. Compatible with international standards BS
+              1387, ASTM A53, and ISO 65.
+            </p>
+            <p>
+              <strong>IS:3589:</strong> Specification for steel tubes for
+              structural purposes including galvanized structural hollow
+              sections used in building construction, scaffolding, and
+              fabricated structures. Covers larger diameter and heavier wall
+              thickness ranges than IS:1239. Includes provisions for cold-formed
+              and hot-finished manufacturing methods.
+            </p>
+
+            <h4>Base Material Properties</h4>
+            <p>
+              <strong>Steel Substrate:</strong> Low carbon mild steel meeting
+              IS:1239 chemical composition limits: Carbon ≤0.25%, Manganese
+              0.30-0.90%, Silicon ≤0.35%, Sulfur ≤0.050%, Phosphorus ≤0.050%.
+              Minimum tensile strength 330 MPa, yield strength 195 MPa,
+              elongation 23% in 50mm gauge length. Base material properties
+              retained after galvanizing process.
+            </p>
+            <p>
+              <strong>Weldability:</strong> Low carbon content and controlled
+              chemistry ensure good weldability using common processes.
+              Galvanizing does not affect base material weld properties. Special
+              considerations required when welding galvanized surfaces: remove
+              zinc coating from immediate joint area, ensure adequate
+              ventilation to exhaust zinc oxide fumes, use higher amperage to
+              compensate for zinc's thermal conductivity. Post-weld touch-up
+              with zinc-rich paint restores corrosion protection.
+            </p>
+
+            <h4>Zinc Coating Specifications</h4>
+            <p>
+              <strong>Coating Weight & Thickness:</strong> IS:1239 Part 2
+              specifies minimum average zinc coating 610 g/m² (85 microns
+              thickness) for pipes up to 50mm NB, 530 g/m² (73 microns) for
+              65-150mm NB. Actual coating thickness typically exceeds minimum
+              requirements, averaging 90-110 microns for enhanced durability.
+              Coating uniformly applied to both internal and external surfaces
+              including threads.
+            </p>
+            <p>
+              <strong>Coating Quality Testing:</strong> Zinc adhesion verified
+              by bending test: 90° bend around mandrel with diameter 4x pipe OD
+              must show no flaking or peeling of coating. Coating thickness
+              measured by magnetic thickness gauge at multiple locations. Zinc
+              coating uniformity assessed by visual inspection for bare spots,
+              runs, or excessive dross (zinc-iron alloy particles). Coating
+              composition verified by chemical analysis.
+            </p>
+
+            <h4>Pressure Ratings & Service Conditions</h4>
+            <p>
+              <strong>Working Pressure:</strong> Class A light pipes rated for 6
+              bar (87 psi), Class B medium for 10 bar (145 psi), Class C heavy
+              for 16 bar (232 psi) cold water service at 20°C. Pressure ratings
+              derated for elevated temperatures: reduce by 10% for each 25°C
+              above ambient. Safety factor minimum 3:1 against burst pressure.
+              Suitable for potable water, irrigation, fire protection,
+              compressed air, and low-pressure steam applications.
+            </p>
+            <p>
+              <strong>Temperature Range:</strong> Suitable for service
+              temperatures -10°C to +200°C. Zinc coating remains intact and
+              protective throughout this range. At temperatures above 200°C,
+              zinc-iron diffusion accelerates potentially affecting coating
+              performance. For high-temperature steam service above 150°C,
+              consider black pipe with high-temperature coating or stainless
+              steel alternatives. Cold weather performance: zinc coating
+              provides corrosion protection even below freezing; avoid impact
+              loads at temperatures below -20°C.
+            </p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Features Section -->
+          <div class="features-section spec-section">
+            <h3>Key Features & Performance Advantages</h3>
+            <div class="feature-row">
+              <div class="feature-box">
+                <h4 data-icon="🛡️">Superior Corrosion Resistance</h4>
+                <p>
+                  Hot-dip galvanized coating provides 25-30 years
+                  maintenance-free service in typical atmospheric conditions.
+                  Zinc's sacrificial protection continues even if coating is
+                  scratched or damaged. Suitable for outdoor exposure, buried
+                  installation, and corrosive environments where black pipe
+                  would rapidly deteriorate. Eliminates need for painting or
+                  periodic maintenance. Ideal for water supply, irrigation, and
+                  fire protection systems requiring long-term reliability.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="💧">Potable Water Safe</h4>
+                <p>
+                  GI pipes widely approved for potable water distribution
+                  systems. Zinc coating is non-toxic and does not leach harmful
+                  substances into water supply. Smooth internal surface resists
+                  bacterial growth and biofilm formation. No taste or odor
+                  imparted to water. Compliance with drinking water standards
+                  IS:10500 and WHO guidelines. Preferred over plastic pipes for
+                  hot water distribution due to superior temperature and
+                  pressure capabilities.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="🔥">Fire Protection Ready</h4>
+                <p>
+                  Non-combustible material maintains integrity during fire
+                  exposure. Retains pressure containment capability at elevated
+                  temperatures up to 200°C encountered in building fires. Widely
+                  specified for fire sprinkler systems per NFPA 13 and IS:15553.
+                  Threaded connections allow rapid installation without hot work
+                  permits. Galvanized coating prevents internal corrosion in wet
+                  pipe sprinkler systems preventing clogging of sprinkler heads.
+                  Available with FM and UL approvals for fire protection
+                  applications.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="⚡">Quick Installation</h4>
+                <p>
+                  Threaded connections enable fast assembly without specialized
+                  welding equipment or certified welders. Screwed joints can be
+                  made and re-made for easy modification and maintenance. Wide
+                  availability of standard GI fittings (elbows, tees, unions,
+                  reducers, caps) simplifies piping design. No field coating
+                  required—ready to install directly from stock. Lighter weight
+                  than concrete or cast iron pipes reduces installation labor.
+                  Pre-cut and threaded pipes minimize on-site preparation time.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Applications -->
+          <div class="applications-section spec-section">
+            <h3>Industry Applications</h3>
+            <div class="app-images-grid">
+              <div class="app-image-card">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Pipes_various.jpg/1200px-Pipes_various.jpg"
+                  alt="Water Supply"
+                />
+                <div class="app-image-overlay">
+                  <h4>🚰 Water Supply & Distribution</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://5.imimg.com/data5/SELLER/Default/2021/3/UW/QF/CZ/3873256/hvac-building-services-500x500.jpg"
+                  alt="HVAC Systems"
+                />
+                <div class="app-image-overlay">
+                  <h4>❄️ HVAC & Mechanical Systems</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://havitsteelstructure.com/wp-content/uploads/2020/08/steel-structure-detail-4.jpg"
+                  alt="Construction Framework"
+                />
+                <div class="app-image-overlay">
+                  <h4>🏗️ Building Construction</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://www.universalimplements.com/img/products/category/harrows.png"
+                  alt="Agricultural Systems"
+                />
+                <div class="app-image-overlay">
+                  <h4>🚜 Agricultural Irrigation</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTiz64rgqnxZ7bqqNz8h9-dEtLqssiZSI51Q&s"
+                  alt="Fire Protection"
+                />
+                <div class="app-image-overlay">
+                  <h4>🔥 Fire Sprinkler Systems</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://gates.scene7.com/is/image/gates/india-heavy-machinery?$Image_Responsive_Preset$&scl=1"
+                  alt="Industrial Applications"
+                />
+                <div class="app-image-overlay">
+                  <h4>🏭 Industrial Process Piping</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://www.avanticorporate.com/wp-content/uploads/2022/01/commercial-kitchen-size-blog-header-scaled-e1645764462148.jpeg"
+                  alt="Commercial Kitchens"
+                />
+                <div class="app-image-overlay">
+                  <h4>🍽️ Commercial Kitchen Gas Lines</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://w-bindustries.com/wp-content/uploads/2017/02/aluminum-industrial-work-platform-wb-industries.jpg"
+                  alt="Scaffolding"
+                />
+                <div class="app-image-overlay">
+                  <h4>🪜 Scaffolding & Support Structures</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Seamless Pipes Modal -->
+    <div class="modal" id="modal-seamless-pipes">
+      <div class="scroll-progress" id="scrollProgressSeamless"></div>
+      <div class="modal-header">
+        <div class="container">
+          <h2>🔵 Seamless Pipes (ASTM/API Grade)</h2>
+          <button class="close-button" onclick="closeModal()">✕ Close</button>
+        </div>
+      </div>
+      <div class="modal-content">
+        <div class="container">
+          <div class="divider"></div>
+
+          <!-- Product Overview -->
+          <div class="spec-content spec-section">
+            <h3>Seamless Pipe Manufacturing & Types</h3>
+
+            <div class="config-row">
+              <div class="config-text">
+                <h4>Hot-Finished Seamless Process</h4>
+                <p>
+                  <strong>Manufacturing:</strong> Seamless pipes manufactured
+                  through rotary piercing of solid round steel billets at
+                  temperatures above 1200°C. Piercing mill uses conical rolls
+                  and mandrel to create hollow shell which is then elongated and
+                  reduced to final dimensions through pilgering or mandrel
+                  rolling. Absence of longitudinal weld seam provides uniform
+                  strength in all directions and eliminates potential failure
+                  point in high-pressure applications.
+                </p>
+                <p>
+                  <strong>Heat Treatment:</strong> Hot-finished pipes undergo
+                  normalizing heat treatment at 900-950°C followed by controlled
+                  cooling to refine grain structure and optimize mechanical
+                  properties. Stress relieving at 600-650°C removes residual
+                  stresses from manufacturing. Optional quench and temper
+                  treatment for enhanced strength grades. Heat treatment
+                  certificates provided documenting time-temperature profiles
+                  and resulting properties.
+                </p>
+              </div>
+              <div class="config-image">
+                <img
+                  src="https://www.astmsteelpipes.com/uploaded_files/category_images/Seamless-Steel-Pipe01_10_37.jpg"
+                  alt="Seamless Pipes Manufacturing"
+                />
+              </div>
+            </div>
+
+            <div class="config-row reverse">
+              <div class="config-image">
+                <img
+                  src="https://www.ashapurasteelpipe.com/wp-content/webp-express/webp-images/uploads/2023/06/Carbon-Steel-Seamless-Pipe-Vs-Seamless-Steel-Pipe.jpg.webp"
+                  alt="Seamless Pipe Types"
+                />
+              </div>
+              <div class="config-text">
+                <h4>ASTM & API Grade Materials</h4>
+                <p>
+                  <strong>ASTM A106:</strong> Standard specification for
+                  seamless carbon steel pipe for high-temperature service.
+                  Grades A (min 205 MPa YS), B (min 240 MPa YS), and C (min 275
+                  MPa YS) available. Grade B most commonly specified offering
+                  excellent balance of strength, weldability, and economy.
+                  Suitable for temperatures from -29°C to +400°C. Used in power
+                  plants, refineries, and petrochemical facilities.
+                </p>
+                <p>
+                  <strong>API 5L:</strong> Specification for line pipe used in
+                  oil and gas transmission. Grades from B to X80 with yield
+                  strengths 245 MPa to 555 MPa. PSL1 (standard quality) and PSL2
+                  (higher quality with additional testing) levels available.
+                  Sour service grades meeting NACE MR0175 for H2S environments.
+                  End preparation per API 5L: plain end, beveled end for
+                  welding, or threaded per API 5B.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Technical Specifications -->
+          <div class="spec-content spec-section">
+            <h3>Technical Standards & Properties</h3>
+
+            <h4>Size Range & Schedules</h4>
+            <p>
+              <strong>Diameter Range:</strong> Seamless pipes available from
+              1/8" (6mm) to 26" (660mm) OD covering complete range of industrial
+              piping requirements. Small bore 1/8" to 2" for instrumentation and
+              sampling lines. Medium bore 2-1/2" to 12" for process piping and
+              utility distribution. Large bore 14" to 26" for main headers,
+              transmission lines, and critical services.
+            </p>
+            <p>
+              <strong>Wall Thickness Schedules:</strong> Standard schedules per
+              ASME B36.10M: SCH 10, 20, 30, 40, 60, 80, 100, 120, 140, 160, and
+              XXS (double extra strong). Schedule 40 and 80 most common for
+              general service. Schedule selection based on pressure-temperature
+              rating, corrosion allowance, and mechanical loads. Custom wall
+              thickness available for special applications.
+            </p>
+
+            <h4>Pressure & Temperature Ratings</h4>
+            <p>
+              <strong>Pressure Capability:</strong> Working pressure calculated
+              per ASME B31.3 process piping code using formula P = 2St/D where
+              S=allowable stress, t=wall thickness, D=outside diameter. ASTM
+              A106 Grade B SCH 40 4" pipe rated 6800 kPa (987 psi) at 20°C,
+              derated to 4100 kPa (595 psi) at 400°C. Higher schedules and
+              grades provide proportionally higher pressure ratings.
+            </p>
+            <p>
+              <strong>Temperature Limits:</strong> ASTM A106 carbon steel
+              suitable for continuous service -29°C to +400°C. Brief excursions
+              to 450°C permissible but not recommended for sustained operation
+              due to graphitization risk. For temperatures above 400°C, specify
+              chrome-moly alloy grades ASTM A335 P5, P9, P11, P22, or P91 with
+              service limits to 650°C.
+            </p>
+
+            <h4>Material Testing & Certification</h4>
+            <p>
+              <strong>Mechanical Testing:</strong> Each lot tested for tensile
+              strength, yield strength, and elongation per ASTM A370 standard
+              test methods. Flattening test per ASTM A530 verifies ductility and
+              absence of laminations. Flaring test for pipes ≤2" NB. Hydrostatic
+              testing to 1.5x working pressure minimum 5 seconds hold time. Mill
+              test reports document all test results.
+            </p>
+            <p>
+              <strong>Non-Destructive Examination:</strong> Ultrasonic testing
+              per ASTM A435 or eddy current testing per ASTM A450 detects
+              internal defects, inclusions, and wall thickness variations.
+              Magnetic particle testing identifies surface discontinuities. API
+              5L PSL2 pipes undergo 100% body ultrasonic inspection.
+              Radiographic testing of welds for welded piping systems using
+              seamless pipes.
+            </p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Features -->
+          <div class="features-section spec-section">
+            <h3>Key Advantages of Seamless Construction</h3>
+            <div class="feature-row">
+              <div class="feature-box">
+                <h4 data-icon="💪">Uniform Strength</h4>
+                <p>
+                  Absence of weld seam provides uniform strength in all
+                  directions without preferential failure plane. Hoop stress and
+                  longitudinal stress equally distributed around pipe
+                  circumference. No heat-affected zone (HAZ) with altered
+                  microstructure. Ideal for cyclic pressure loading, thermal
+                  expansion/contraction cycles, and vibration service where
+                  welded seam could initiate fatigue cracks.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="🔥">High-Pressure Capability</h4>
+                <p>
+                  Seamless construction allows higher working pressures than
+                  equivalent welded pipe due to absence of weld seam stress
+                  concentration. Particularly advantageous in heavy-wall,
+                  small-diameter applications where weld quality control
+                  difficult. Preferred for critical services: boiler tubes,
+                  superheater tubes, high-pressure steam, hydraulic cylinders,
+                  and gas transmission lines operating near maximum allowable
+                  stress.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="⚗️">Corrosion Resistance</h4>
+                <p>
+                  Uniform metallurgical structure without weld seam eliminates
+                  galvanic corrosion risk between weld metal and base metal. No
+                  crevices or discontinuities where corrosive media can
+                  accumulate. Particularly important in sour gas service (H2S),
+                  amine treating units, and corrosive chemical processes. Smooth
+                  internal surface minimizes erosion-corrosion in high-velocity
+                  flow applications.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="🌡️">Temperature Cycling</h4>
+                <p>
+                  Seamless pipes excel in applications with frequent thermal
+                  cycles or rapid temperature changes. No differential expansion
+                  between weld and base metal eliminating thermal fatigue risk.
+                  Suitable for steam systems with frequent start-up/shut-down
+                  cycles, quench water lines, and processes alternating between
+                  hot and cold service. Maintains integrity through hundreds of
+                  thousands of thermal cycles.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Applications -->
+          <div class="applications-section spec-section">
+            <h3>Industry Applications</h3>
+            <div class="app-images-grid">
+              <div class="app-image-card">
+                <img
+                  src="https://gates.scene7.com/is/image/gates/india-heavy-machinery?$Image_Responsive_Preset$&scl=1"
+                  alt="Oil & Gas"
+                />
+                <div class="app-image-overlay">
+                  <h4>⛽ Oil & Gas Transmission</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://havitsteelstructure.com/wp-content/uploads/2020/08/steel-structure-detail-4.jpg"
+                  alt="Power Plants"
+                />
+                <div class="app-image-overlay">
+                  <h4>⚡ Power Generation Plants</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCSKjqSduX8lsI55eEvd-dxfbMdvooZViaRw&s"
+                  alt="Petrochemical"
+                />
+                <div class="app-image-overlay">
+                  <h4>🏭 Petrochemical Processing</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://5.imimg.com/data5/SELLER/Default/2021/3/UW/QF/CZ/3873256/hvac-building-services-500x500.jpg"
+                  alt="Boiler Systems"
+                />
+                <div class="app-image-overlay">
+                  <h4>🔥 Boiler & Superheater Tubes</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://www.general-steel.com/wp-content/uploads/2024/06/laser-cutting-machine-services.jpg"
+                  alt="Hydraulic Systems"
+                />
+                <div class="app-image-overlay">
+                  <h4>💧 Hydraulic Cylinders</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://architectureideas.info/wp-content/uploads/2008/08/ARCHITECTURE-1024x682.jpeg"
+                  alt="Heat Exchangers"
+                />
+                <div class="app-image-overlay">
+                  <h4>🌡️ Heat Exchanger Tubes</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ERW Pipes Modal -->
+    <div class="modal" id="modal-erw-pipes">
+      <div class="scroll-progress" id="scrollProgressERW"></div>
+      <div class="modal-header">
+        <div class="container">
+          <h2>⚡ ERW Pipes (Electric Resistance Welded)</h2>
+          <button class="close-button" onclick="closeModal()">✕ Close</button>
+        </div>
+      </div>
+      <div class="modal-content">
+        <div class="container">
+          <div class="divider"></div>
+
+          <!-- Product Overview -->
+          <div class="spec-content spec-section">
+            <h3>ERW Manufacturing Process & Technology</h3>
+
+            <div class="config-row">
+              <div class="config-text">
+                <h4>High-Frequency Induction Welding</h4>
+                <p>
+                  <strong>Process Description:</strong> ERW pipes manufactured
+                  by forming hot-rolled steel coil through series of rollers
+                  into tubular shape with edges butted together. High-frequency
+                  induction coils (200-400 kHz) heat edges to forging
+                  temperature (1300°C) without melting. Forge rolls apply
+                  pressure forcing heated edges together creating solid-state
+                  weld without filler material. Narrow heat-affected zone (HAZ)
+                  typically 1-2mm width.
+                </p>
+                <p>
+                  <strong>Weld Quality:</strong> Modern ERW process produces
+                  weld with strength equal to or exceeding base material.
+                  Minimal grain growth in narrow HAZ preserves parent metal
+                  properties. Internal and external flash trimmed by cutting
+                  tools leaving smooth surface. Online ultrasonic and eddy
+                  current testing detects weld defects during production. Weld
+                  seam stress-relieved by post-weld heat treatment for critical
+                  applications.
+                </p>
+              </div>
+              <div class="config-image">
+                <img
+                  src="https://www.oshwin.com/images/stainless-steel-erw-pipe-2.jpg"
+                  alt="ERW Welding Process"
+                />
+              </div>
+            </div>
+
+            <div class="config-row reverse">
+              <div class="config-image">
+                <img
+                  src="https://pipetubemill.com/wp-content/uploads/2023/03/erw-pipe-mill.jpg"
+                  alt="ERW Pipe Production"
+                />
+              </div>
+              <div class="config-text">
+                <h4>Size Range & Production Efficiency</h4>
+                <p>
+                  <strong>Diameter Range:</strong> ERW process most economical
+                  for pipes 1/2" to 24" (15mm to 600mm) OD. Particularly
+                  cost-effective for large diameter thin-wall pipes where
+                  seamless manufacturing would be prohibitively expensive. Wall
+                  thickness range 1.2mm to 25mm depending on diameter and
+                  application. Standard lengths 6m to 12m with precision cutting
+                  to customer requirements.
+                </p>
+                <p>
+                  <strong>Production Advantages:</strong> Continuous
+                  coil-to-pipe process enables high production rates and
+                  consistent quality. Automated dimensional control ensures
+                  tight tolerances on OD (±0.5%), wall thickness (±10%), and
+                  length (±3mm). Lower material waste compared to seamless
+                  piercing process. Faster delivery times due to higher
+                  production capacity. Cost advantage 15-30% compared to
+                  equivalent seamless pipes.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Technical Standards -->
+          <div class="spec-content spec-section">
+            <h3>Standards & Specifications</h3>
+
+            <h4>Material Grades & Chemistry</h4>
+            <p>
+              <strong>Carbon Steel Grades:</strong> ASTM A53 Grade A (205 MPa
+              YS) and Grade B (240 MPa YS) for general structural and pressure
+              applications. ASTM A500 Grade A, B, C for structural hollow
+              sections. API 5L Grades B to X70 for oil and gas pipelines. Low
+              carbon content 0.12-0.23% C ensures excellent weldability.
+              Manganese 0.40-1.35% provides strength. Silicon, sulfur,
+              phosphorus controlled for toughness and ductility.
+            </p>
+            <p>
+              <strong>Alloy Steel Options:</strong> ASTM A335 chrome-moly alloy
+              grades P5, P9, P11, P22 available for elevated temperature service
+              to 650°C. Stainless steel ERW per ASTM A312 grades 304, 316, 321
+              for corrosion resistance. Duplex stainless steel ERW for
+              high-strength corrosion-resistant applications. Nickel alloy ERW
+              pipes for extreme corrosive environments.
+            </p>
+
+            <h4>Quality Control & Testing</h4>
+            <p>
+              <strong>Weld Inspection:</strong> 100% online ultrasonic testing
+              of weld seam during production using through-transmission or
+              pulse-echo methods. Defect detection sensitivity 5% wall thickness
+              minimum. Magnetic particle or liquid penetrant testing of weld
+              seam surface. Eddy current testing for surface and near-surface
+              discontinuities. Reject pipes with weld defects removed from
+              production line.
+            </p>
+            <p>
+              <strong>Hydrostatic Testing:</strong> Each pipe hydrostatically
+              tested to minimum 1.5x working pressure per ASTM and API
+              requirements. Test pressure held minimum 5 seconds (ASTM) or 5-10
+              seconds (API) without leakage or visible distortion. Test pressure
+              and duration recorded on mill test report. Alternative
+              non-destructive electric test per ASTM A450 for thin-wall pipes
+              where hydrostatic testing may cause deformation.
+            </p>
+
+            <h4>Dimensional Tolerances</h4>
+            <p>
+              <strong>Diameter Control:</strong> Outside diameter tolerance
+              ±0.5% (±0.75% for OD > 406mm) ensures compatibility with standard
+              fittings and flanges. Inside diameter calculated from OD and
+              measured wall thickness. Ovality (difference between maximum and
+              minimum diameter) limited to 1% of nominal OD. Tighter tolerances
+              available for precision applications requiring close fits.
+            </p>
+            <p>
+              <strong>Wall Thickness & Length:</strong> Wall thickness tolerance
+              +15%/-10% per ASTM A53, ±10% per API 5L. Minimum wall thickness at
+              any point ≥87.5% of nominal. Straightness tolerance 0.15% of
+              length (1.5mm per meter). Length tolerance ±3mm for specified
+              lengths, +50mm/-0mm for random lengths. Squareness of cut: pipe
+              ends perpendicular to longitudinal axis within 1% of OD.
+            </p>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Features -->
+          <div class="features-section spec-section">
+            <h3>ERW Pipe Advantages</h3>
+            <div class="feature-row">
+              <div class="feature-box">
+                <h4 data-icon="💰">Cost-Effective Solution</h4>
+                <p>
+                  ERW pipes offer 15-30% cost savings compared to seamless pipes
+                  of equivalent size and grade. High production efficiency and
+                  lower material waste translate to competitive pricing.
+                  Particularly economical for large diameter applications where
+                  seamless manufacturing costly. Continuous production process
+                  enables shorter lead times and better inventory availability.
+                  Ideal for budget-conscious projects requiring ASTM/API quality
+                  at lower cost.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="📏">Precise Dimensions</h4>
+                <p>
+                  Tight dimensional tolerances ±0.5% on OD and ±10% on wall
+                  thickness ensure consistent fit with standard components.
+                  Superior roundness compared to seamless pipes reduces need for
+                  field fitting and adjustments. Straight pipe minimizes
+                  alignment issues during installation. Uniform wall thickness
+                  throughout pipe length optimizes pressure containment.
+                  Precision dimensions critical for threaded connections,
+                  flanged joints, and grooved couplings.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="🔧">Excellent Weldability</h4>
+                <p>
+                  Controlled chemistry and narrow HAZ provide excellent field
+                  weldability using common processes (SMAW, GMAW, GTAW). No
+                  preheat required for carbon steel grades in most applications.
+                  ERW weld seam does not create preferential corrosion path or
+                  structural weak point when pipe welded in fabricated
+                  assemblies. Low carbon equivalent ensures crack-free welds.
+                  Compatible with automatic welding equipment for high-volume
+                  fabrication projects.
+                </p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="✅">Code Approved</h4>
+                <p>
+                  ERW pipes fully approved for use under ASME B31.1 (Power
+                  Piping), B31.3 (Process Piping), B31.4 (Pipeline
+                  Transportation Systems for Liquid Hydrocarbons), and B31.8
+                  (Gas Transmission and Distribution). API 5L specification
+                  widely accepted for oil and gas pipelines worldwide. Modern
+                  high-frequency ERW process produces welds meeting stringent
+                  code requirements for critical services. Suitable for both
+                  above-ground and buried installations.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <!-- Applications -->
+          <div class="applications-section spec-section">
+            <h3>Industry Applications</h3>
+            <div class="app-images-grid">
+              <div class="app-image-card">
+                <img
+                  src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Pipes_various.jpg/1200px-Pipes_various.jpg"
+                  alt="Water Distribution"
+                />
+                <div class="app-image-overlay">
+                  <h4>🚰 Municipal Water Systems</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://gates.scene7.com/is/image/gates/india-heavy-machinery?$Image_Responsive_Preset$&scl=1"
+                  alt="Pipeline"
+                />
+                <div class="app-image-overlay">
+                  <h4>⛽ Oil & Gas Pipelines</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://havitsteelstructure.com/wp-content/uploads/2020/08/steel-structure-detail-4.jpg"
+                  alt="Structural"
+                />
+                <div class="app-image-overlay">
+                  <h4>🏗️ Structural Applications</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://5.imimg.com/data5/SELLER/Default/2021/3/UW/QF/CZ/3873256/hvac-building-services-500x500.jpg"
+                  alt="HVAC"
+                />
+                <div class="app-image-overlay">
+                  <h4>❄️ HVAC Distribution</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTiz64rgqnxZ7bqqNz8h9-dEtLqssiZSI51Q&s"
+                  alt="Fire Protection"
+                />
+                <div class="app-image-overlay">
+                  <h4>🔥 Fire Protection Systems</h4>
+                </div>
+              </div>
+              <div class="app-image-card">
+                <img
+                  src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTCSKjqSduX8lsI55eEvd-dxfbMdvooZViaRw&s"
+                  alt="Industrial"
+                />
+                <div class="app-image-overlay">
+                  <h4>🏭 Industrial Process Piping</h4>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    
+    <section class="testimonials">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2>What Our Clients Say</h2>
+          <p>Trusted by contractors, fabricators and OEMs across India</p>
+        </div>
+        <div class="testi-track">
+          <div class="testi-slide active">
+            <p class="testi-quote">Consistent quality and they never miss a delivery date, even on our largest structural orders. That reliability is worth more than a small discount elsewhere.</p>
+            <div class="testi-name">Rajesh Mehta</div>
+            <div class="testi-role">Site Head, Mehta Constructions, Pune</div>
+          </div>
+          <div class="testi-slide">
+            <p class="testi-quote">We switched our entire fastener procurement to them last year. Their custom cutting and packing for export shipments saved us weeks of coordination.</p>
+            <div class="testi-name">Fatima Al Suwaidi</div>
+            <div class="testi-role">Procurement Lead, Gulf Fabrication LLC</div>
+          </div>
+          <div class="testi-slide">
+            <p class="testi-quote">Mill test certificates for every lot, no exceptions. For our pressure-piping work that's non-negotiable, and they've never let us down.</p>
+            <div class="testi-name">Suresh Iyer</div>
+            <div class="testi-role">QA Manager, Iyer Engineering Works</div>
+          </div>
+        </div>
+        <div class="testi-dots"></div>
+      </div>
+    </section>
+
+    <section class="cert-strip">
+      <div class="container">
+        <div class="cert-row reveal">
+          <div class="cert-chip"><span class="cert-ico">📜</span> ISO 9001:2015 Certified</div>
+          <div class="cert-chip"><span class="cert-ico">🏛️</span> BIS Licensed</div>
+          <div class="cert-chip"><span class="cert-ico">🏭</span> MSME Registered</div>
+          <div class="cert-chip"><span class="cert-ico">🌐</span> Recognized Export House</div>
+          <div class="cert-chip"><span class="cert-ico">🧾</span> GST Compliant</div>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-col">
+            <h3>About India Steel</h3>
+            <p>
+              Leading supplier of quality steel products in India. We provide
+              comprehensive steel solutions with international standard
+              compliance.
+            </p>
+          </div>
+          <div class="footer-col">
+            <h3>Quick Links</h3>
+            <ul>
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">About Us</a></li>
+              <li><a href="#products">Products</a></li>
+              <li><a href="#contact">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Product Categories</h3>
+            <ul>
+              <li><a href="#">Steel Pipes & Tubes</a></li>
+              <li><a href="#">Pipe Fittings</a></li>
+              <li><a href="#">Structural Steel</a></li>
+              <li><a href="#">Sheets & Plates</a></li>
+            </ul>
+          </div>
+          <div class="footer-col">
+            <h3>Standards We Follow</h3>
+            <ul>
+              <li>ASTM Standards</li>
+              <li>API Specifications</li>
+              <li>IS Standards</li>
+              <li>BS Standards</li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2025 India Steel Industries. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // Filter Products
+      function filterProducts(category) {
+        const items = document.querySelectorAll(".category-item");
+        const buttons = document.querySelectorAll(".filter-btn");
+        let visibleCount = 0;
+
+        // Update active button
+        buttons.forEach((btn) => btn.classList.remove("active"));
+        event.target.classList.add("active");
+
+        // Clear search box
+        document.querySelector(".search-box input").value = "";
+
+        // Filter items
+        items.forEach((item) => {
+          if (category === "all" || item.dataset.category === category) {
+            item.classList.remove("hidden");
+            visibleCount++;
+          } else {
+            item.classList.add("hidden");
+          }
+        });
+
+        // Update count
+        updateResultsCount(visibleCount);
+      }
+
+      // Search Products
+      function searchProducts(query) {
+        const items = document.querySelectorAll(".category-item");
+        const searchTerm = query.toLowerCase();
+        let visibleCount = 0;
+
+        // Reset filter buttons when searching
+        if (query.length > 0) {
+          document
+            .querySelectorAll(".filter-btn")
+            .forEach((btn) => btn.classList.remove("active"));
+        }
+
+        items.forEach((item) => {
+          const name = item.dataset.name.toLowerCase();
+          if (name.includes(searchTerm)) {
+            item.classList.remove("hidden");
+            visibleCount++;
+          } else {
+            item.classList.add("hidden");
+          }
+        });
+
+        updateResultsCount(visibleCount);
+      }
+
+      // Update Results Count
+      function updateResultsCount(count) {
+        const resultsCount = document.getElementById("resultsCount");
+        resultsCount.textContent = `Showing ${count} product${
+          count !== 1 ? "s" : ""
+        }`;
+      }
+
+      // Open Modal with Scroll Animations
+      function openModal(id, card) {
+        document
+          .querySelectorAll(".modal")
+          .forEach((m) => m.classList.remove("active"));
+        document
+          .querySelectorAll(".category-item")
+          .forEach((c) => c.classList.remove("selected"));
+
+        const modal = document.getElementById("modal-" + id);
+        modal.classList.add("active");
+        card.classList.add("selected");
+        document.body.style.overflow = "hidden";
+        window.scrollTo({ top: 0, behavior: "smooth" });
+
+        // Initialize scroll animations
+        setTimeout(() => {
+          observeElements();
+
+          // Update scroll progress for the specific modal
+          if (id === "bolts") {
+            updateScrollProgress("scrollProgressBolts");
+          } else if (id === "rods") {
+            updateScrollProgress("scrollProgressRods");
+          } else if (id === "u-bolts") {
+            updateScrollProgress("scrollProgressUBolts");
+          }
+        }, 100);
+      }
+
+      // Close Modal
+      function closeModal() {
+        document
+          .querySelectorAll(".modal")
+          .forEach((m) => m.classList.remove("active"));
+        document
+          .querySelectorAll(".category-item")
+          .forEach((c) => c.classList.remove("selected"));
+        document.body.style.overflow = "auto";
+      }
+
+      // Escape key to close modal
+      document.addEventListener("keydown", function (e) {
+        if (e.key === "Escape") {
+          closeModal();
+        }
+      });
+
+      // Scroll Animation Observer
+      function observeElements() {
+        const observer = new IntersectionObserver(
+          (entries) => {
+            entries.forEach((entry) => {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("visible");
+              }
+            });
+          },
+          {
+            threshold: 0.1,
+            rootMargin: "0px 0px -100px 0px",
+          }
+        );
+
+        document.querySelectorAll(".spec-section").forEach((el) => {
+          observer.observe(el);
+        });
+      }
+
+      // Scroll Progress Bar
+      function updateScrollProgress(progressId) {
+        const modal = document.querySelector(".modal.active");
+        if (!modal) return;
+
+        modal.addEventListener("scroll", function () {
+          const scrollProgress = document.getElementById(progressId);
+          if (!scrollProgress) return;
+
+          const scrollTop = modal.scrollTop;
+          const scrollHeight = modal.scrollHeight - modal.clientHeight;
+          const progress = (scrollTop / scrollHeight) * 100;
+          scrollProgress.style.width = progress + "%";
+        });
+      }
+
+      // Smooth scroll for modals
+      document.querySelectorAll(".modal").forEach((modal) => {
+        modal.style.scrollBehavior = "smooth";
+      });
+    </script>
+  
+    <!-- API 5L Line Pipes Modal -->
+    <div class="modal" id="modal-api-line-pipes">
+      <div class="scroll-progress" id="scrollProgress-api-line-pipes"></div>
+      <div class="modal-header">
+        <div class="container">
+          <h2>⛽ API 5L Line Pipes</h2>
+          <button class="close-button" onclick="closeModal()">✕ Close</button>
+        </div>
+      </div>
+      <div class="modal-content">
+        <div class="container">
+          <div class="divider"></div>
+
+          <div class="spec-content spec-section">
+            <h3>API 5L Line Pipes - Overview</h3>
+            <div class="config-row">
+              <div class="config-text">
+                <h4>Product Overview</h4>
+                <p>Seamless and ERW line pipes built for cross-country oil and gas pipelines.</p>
+                <div class="product-specs">
+                  <span class="spec-badge">API 5L</span> <span class="spec-badge">2"–48" NB</span>
+                </div>
+              </div>
+              <div class="config-image">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Repair%20and%20welding%20of%20steam%20pipes.jpg" alt="API 5L Line Pipes" />
+              </div>
+            </div>
+
+            <div class="config-row reverse">
+              <div class="config-image">
+                <img src="https://commons.wikimedia.org/wiki/Special:FilePath/Rusty%20steel%20pipes%20piled%20up%20on%20the%20roadside.jpg" alt="API 5L Line Pipes" />
+              </div>
+              <div class="config-text">
+                <h4>Technical Specifications</h4>
+                <table class="spec-table">
+                  <thead>
+                    <tr><th>Parameter</th><th>Value</th></tr>
+                  </thead>
+                  <tbody>
+                <tr><td>Grade</td><td>API 5L Gr. B / X42-X70</td></tr>
+                <tr><td>Size Range</td><td>2" to 48" NB</td></tr>
+                <tr><td>Type</td><td>Seamless / ERW / LSAW</td></tr>
+                <tr><td>Standard</td><td>API 5L / IS 3589</td></tr>
+                <tr><td>Coating</td><td>3LPE / FBE on request</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+
+          <div class="divider"></div>
+
+          <div class="features-section spec-section">
+            <h3>Key Features & Benefits</h3>
+            <div class="feature-row">
+              <div class="feature-box">
+                <h4 data-icon="✅">Highlight 1</h4>
+                <p>Seamless, ERW and LSAW construction covering 2" to 48" NB</p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="🔧">Highlight 2</h4>
+                <p>API 5L Gr. B through X70 grades for cross-country pipelines</p>
+              </div>
+              <div class="feature-box">
+                <h4 data-icon="⭐">Highlight 3</h4>
+                <p>3LPE or FBE coating available on request</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="qv-overlay" id="quickViewModal">
+      <div class="qv-box">
+        <div class="qv-grid">
+          <div class="qv-gallery">
+            <img id="qvGalleryImg" src="" alt="Product image" />
+            <div class="qv-gdots" id="qvGalleryDots"></div>
+          </div>
+          <div class="qv-body">
+            <button class="qv-close" onclick="closeQuickView()">&times;</button>
+            <span class="qv-badge" id="qvBadge">New Arrival</span>
+            <h3 id="qvName"></h3>
+            <p class="qv-desc" id="qvDesc"></p>
+            <ul class="qv-specs" id="qvSpecs"></ul>
+            <div class="qv-actions">
+              <button class="qv-primary" onclick="quickViewInquire()">Get Quote</button>
+              <button class="qv-secondary" onclick="closeQuickView()">Close</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="float-actions">
+      <a class="float-btn float-whatsapp" href="https://wa.me/910000000000" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">💬</a>
+      <button class="float-btn float-top" aria-label="Back to top">↑</button>
+    </div>
+
+    <script>
+      window.quickViewData = {
+  "api-line-pipes": {
+    "badge": "Oil & Gas \u00b7 New Arrival",
+    "tags": [
+      "API 5L",
+      "2\"\u201348\" NB"
+    ],
+    "name": "API 5L Line Pipes",
+    "description": "Seamless and ERW line pipes built for cross-country oil and gas pipelines.",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Repair%20and%20welding%20of%20steam%20pipes.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Rusty%20steel%20pipes%20piled%20up%20on%20the%20roadside.jpg"
+    ],
+    "specs": [
+      {
+        "label": "Grade",
+        "value": "API 5L Gr. B / X42-X70"
+      },
+      {
+        "label": "Size Range",
+        "value": "2\" to 48\" NB"
+      },
+      {
+        "label": "Type",
+        "value": "Seamless / ERW / LSAW"
+      },
+      {
+        "label": "Standard",
+        "value": "API 5L / IS 3589"
+      },
+      {
+        "label": "Coating",
+        "value": "3LPE / FBE on request"
+      }
+    ],
+    "features": [
+      "Seamless, ERW and LSAW construction covering 2\" to 48\" NB",
+      "API 5L Gr. B through X70 grades for cross-country pipelines",
+      "3LPE or FBE coating available on request"
+    ]
+  },
+  "gi-pipes": {
+    "badge": "Corrosion Resistant \u00b7 New Arrival",
+    "tags": [
+      "IS 1239",
+      "300g/m\u00b2 Zinc"
+    ],
+    "name": "Galvanized (GI) Pipes",
+    "description": "Hot-dip galvanized pipes for plumbing, fencing and outdoor structural use.",
+    "images": [
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Stainless%20steel%20coiled%20tubes%20made%20by%20Sandvik.jpg",
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Repair%20and%20welding%20of%20steam%20pipes.jpg"
+    ],
+    "specs": [
+      {
+        "label": "Size Range",
+        "value": "15 NB to 150 NB"
+      },
+      {
+        "label": "Coating",
+        "value": "Min. 300 g/m\u00b2 zinc"
+      },
+      {
+        "label": "Class",
+        "value": "Light / Medium / Heavy"
+      },
+      {
+        "label": "Standard",
+        "value": "IS 1239 Part 1"
+      },
+      {
+        "label": "Ends",
+        "value": "Plain / Threaded & Socketed"
+      }
+    ],
+    "features": [
+      "Hot-dip galvanized with a minimum 300 g/m\u00b2 zinc coating",
+      "Light, medium and heavy class options to IS 1239 Part 1",
+      "Plain or threaded & socketed ends for plumbing, fencing and outdoor structures"
+    ]
+  }
+};
+    </script>
+    <script src="enhancements.js" defer></script>
+  </body>
+</html>
